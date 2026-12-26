@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {
+    };
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A00000000000000000000101 /* NotchPeekApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000201 /* NotchPeekApp.swift */; };
+        A00000000000000000000102 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000202 /* AppDelegate.swift */; };
+        A00000000000000000000103 /* AgentSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000203 /* AgentSession.swift */; };
+        A00000000000000000000104 /* ProcessScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000204 /* ProcessScanner.swift */; };
+        A00000000000000000000105 /* JSONLScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000205 /* JSONLScanner.swift */; };
+        A00000000000000000000106 /* UsageTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000206 /* UsageTracker.swift */; };
+        A00000000000000000000107 /* DirectoryWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000207 /* DirectoryWatcher.swift */; };
+        A00000000000000000000108 /* SessionMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000208 /* SessionMonitor.swift */; };
+        A00000000000000000000109 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000209 /* PermissionManager.swift */; };
+        A00000000000000000000110 /* TerminalController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000210 /* TerminalController.swift */; };
+        A00000000000000000000111 /* NotchPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000211 /* NotchPanel.swift */; };
+        A00000000000000000000112 /* NotchOverlayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000212 /* NotchOverlayController.swift */; };
+        A00000000000000000000113 /* NotchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000213 /* NotchRootView.swift */; };
+        A00000000000000000000114 /* SessionRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000214 /* SessionRowView.swift */; };
+        A00000000000000000000115 /* ClaudeStatusLineInstaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000217 /* ClaudeStatusLineInstaller.swift */; };
+        A00000000000000000000116 /* notchpeek-statusline.sh in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000218 /* notchpeek-statusline.sh */; };
+        A00000000000000000000117 /* NotchLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000219 /* NotchLogger.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A00000000000000000000201 /* NotchPeekApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchPeekApp.swift; sourceTree = "<group>"; };
+        A00000000000000000000202 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+        A00000000000000000000203 /* AgentSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentSession.swift; sourceTree = "<group>"; };
+        A00000000000000000000204 /* ProcessScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessScanner.swift; sourceTree = "<group>"; };
+        A00000000000000000000205 /* JSONLScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONLScanner.swift; sourceTree = "<group>"; };
+        A00000000000000000000206 /* UsageTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageTracker.swift; sourceTree = "<group>"; };
+        A00000000000000000000207 /* DirectoryWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DirectoryWatcher.swift; sourceTree = "<group>"; };
+        A00000000000000000000208 /* SessionMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionMonitor.swift; sourceTree = "<group>"; };
+        A00000000000000000000209 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+        A00000000000000000000210 /* TerminalController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalController.swift; sourceTree = "<group>"; };
+        A00000000000000000000211 /* NotchPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchPanel.swift; sourceTree = "<group>"; };
+        A00000000000000000000212 /* NotchOverlayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchOverlayController.swift; sourceTree = "<group>"; };
+        A00000000000000000000213 /* NotchRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchRootView.swift; sourceTree = "<group>"; };
+        A00000000000000000000214 /* SessionRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRowView.swift; sourceTree = "<group>"; };
+        A00000000000000000000215 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A00000000000000000000216 /* NotchPeek.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotchPeek.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000217 /* ClaudeStatusLineInstaller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeStatusLineInstaller.swift; sourceTree = "<group>"; };
+        A00000000000000000000218 /* notchpeek-statusline.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "notchpeek-statusline.sh"; sourceTree = "<group>"; };
+        A00000000000000000000219 /* NotchLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchLogger.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        A00000000000000000000301 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A00000000000000000000401 = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000402 /* NotchPeek */,
+                A00000000000000000000408 /* Resources */,
+                A00000000000000000000407 /* Products */,
+            );
+            sourceTree = "<group>";
+        };
+        A00000000000000000000402 /* NotchPeek */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000215 /* Info.plist */,
+                A00000000000000000000201 /* NotchPeekApp.swift */,
+                A00000000000000000000202 /* AppDelegate.swift */,
+                A00000000000000000000403 /* Models */,
+                A00000000000000000000404 /* Services */,
+                A00000000000000000000405 /* Overlay */,
+                A00000000000000000000406 /* Views */,
+            );
+            path = NotchPeek;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000403 /* Models */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000203 /* AgentSession.swift */,
+            );
+            path = Models;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000404 /* Services */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000204 /* ProcessScanner.swift */,
+                A00000000000000000000205 /* JSONLScanner.swift */,
+                A00000000000000000000206 /* UsageTracker.swift */,
+                A00000000000000000000207 /* DirectoryWatcher.swift */,
+                A00000000000000000000208 /* SessionMonitor.swift */,
+                A00000000000000000000209 /* PermissionManager.swift */,
+                A00000000000000000000210 /* TerminalController.swift */,
+                A00000000000000000000217 /* ClaudeStatusLineInstaller.swift */,
+                A00000000000000000000219 /* NotchLogger.swift */,
+            );
+            path = Services;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000405 /* Overlay */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000211 /* NotchPanel.swift */,
+                A00000000000000000000212 /* NotchOverlayController.swift */,
+            );
+            path = Overlay;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000406 /* Views */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000213 /* NotchRootView.swift */,
+                A00000000000000000000214 /* SessionRowView.swift */,
+            );
+            path = Views;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000407 /* Products */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000216 /* NotchPeek.app */,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+        A00000000000000000000408 /* Resources */ = {
+            isa = PBXGroup;
+            children = (
+                A00000000000000000000218 /* notchpeek-statusline.sh */,
+            );
+            path = Resources;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A00000000000000000000501 /* NotchPeek */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000802 /* Build configuration list for PBXNativeTarget "NotchPeek" */;
+            buildPhases = (
+                A00000000000000000000303 /* Sources */,
+                A00000000000000000000301 /* Frameworks */,
+                A00000000000000000000302 /* Resources */,
+            );
+            buildRules = (
+            );
+            dependencies = (
+            );
+            name = NotchPeek;
+            productName = NotchPeek;
+            productReference = A00000000000000000000216 /* NotchPeek.app */;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A00000000000000000000601 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                BuildIndependentTargetsInParallel = 1;
+                LastSwiftUpdateCheck = 1600;
+                LastUpgradeCheck = 1600;
+                TargetAttributes = {
+                    A00000000000000000000501 = {
+                        CreatedOnToolsVersion = 16.0;
+                    };
+                };
+            };
+            buildConfigurationList = A00000000000000000000801 /* Build configuration list for PBXProject "NotchPeek" */;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (
+                en,
+                Base,
+            );
+            mainGroup = A00000000000000000000401;
+            productRefGroup = A00000000000000000000407 /* Products */;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                A00000000000000000000501 /* NotchPeek */,
+            );
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        A00000000000000000000302 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A00000000000000000000116 /* notchpeek-statusline.sh in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A00000000000000000000303 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A00000000000000000000101 /* NotchPeekApp.swift in Sources */,
+                A00000000000000000000102 /* AppDelegate.swift in Sources */,
+                A00000000000000000000103 /* AgentSession.swift in Sources */,
+                A00000000000000000000104 /* ProcessScanner.swift in Sources */,
+                A00000000000000000000105 /* JSONLScanner.swift in Sources */,
+                A00000000000000000000106 /* UsageTracker.swift in Sources */,
+                A00000000000000000000107 /* DirectoryWatcher.swift in Sources */,
+                A00000000000000000000108 /* SessionMonitor.swift in Sources */,
+                A00000000000000000000109 /* PermissionManager.swift in Sources */,
+                A00000000000000000000110 /* TerminalController.swift in Sources */,
+                A00000000000000000000115 /* ClaudeStatusLineInstaller.swift in Sources */,
+                A00000000000000000000117 /* NotchLogger.swift in Sources */,
+                A00000000000000000000111 /* NotchPanel.swift in Sources */,
+                A00000000000000000000112 /* NotchOverlayController.swift in Sources */,
+                A00000000000000000000113 /* NotchRootView.swift in Sources */,
+                A00000000000000000000114 /* SessionRowView.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A00000000000000000000701 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                ENABLE_TESTABILITY = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_DYNAMIC_NO_PIC = NO;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_OPTIMIZATION_LEVEL = 0;
+                GCC_PREPROCESSOR_DEFINITIONS = (
+                    "DEBUG=1",
+                    "$(inherited)",
+                );
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                MACOSX_DEPLOYMENT_TARGET = 15.0;
+                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                MTL_FAST_MATH = YES;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = macosx;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        A00000000000000000000702 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ALWAYS_SEARCH_USER_PATHS = NO;
+                CLANG_ANALYZER_NONNULL = YES;
+                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                CLANG_ENABLE_MODULES = YES;
+                CLANG_ENABLE_OBJC_ARC = YES;
+                CLANG_ENABLE_OBJC_WEAK = YES;
+                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                CLANG_WARN_BOOL_CONVERSION = YES;
+                CLANG_WARN_COMMA = YES;
+                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                CLANG_WARN_EMPTY_BODY = YES;
+                CLANG_WARN_ENUM_CONVERSION = YES;
+                CLANG_WARN_INFINITE_RECURSION = YES;
+                CLANG_WARN_INT_CONVERSION = YES;
+                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                CLANG_WARN_UNREACHABLE_CODE = YES;
+                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                COPY_PHASE_STRIP = NO;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                ENABLE_NS_ASSERTIONS = NO;
+                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                GCC_NO_COMMON_BLOCKS = YES;
+                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                GCC_WARN_UNUSED_FUNCTION = YES;
+                GCC_WARN_UNUSED_VARIABLE = YES;
+                MACOSX_DEPLOYMENT_TARGET = 15.0;
+                MTL_ENABLE_DEBUG_INFO = NO;
+                MTL_FAST_MATH = YES;
+                SDKROOT = macosx;
+                SWIFT_COMPILATION_MODE = wholemodule;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+        A00000000000000000000703 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                COMBINE_HIDPI_IMAGES = YES;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = NotchPeek/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/../Frameworks",
+                );
+                MACOSX_DEPLOYMENT_TARGET = 15.0;
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = com.example.NotchPeek;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Debug;
+        };
+        A00000000000000000000704 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGN_STYLE = Automatic;
+                COMBINE_HIDPI_IMAGES = YES;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = NotchPeek/Info.plist;
+                LD_RUNPATH_SEARCH_PATHS = (
+                    "$(inherited)",
+                    "@executable_path/../Frameworks",
+                );
+                MACOSX_DEPLOYMENT_TARGET = 15.0;
+                MARKETING_VERSION = 0.1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = com.example.NotchPeek;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SWIFT_VERSION = 5.0;
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A00000000000000000000801 /* Build configuration list for PBXProject "NotchPeek" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A00000000000000000000701 /* Debug */,
+                A00000000000000000000702 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A00000000000000000000802 /* Build configuration list for PBXNativeTarget "NotchPeek" */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A00000000000000000000703 /* Debug */,
+                A00000000000000000000704 /* Release */,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A00000000000000000000601 /* Project object */;
+}
